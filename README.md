@@ -23,7 +23,7 @@ The program implements:
 4. Gaussian Naive Bayes
 5. Random Forest (Ensemble)
 
-Each model is evaluated using Accuracy, ROC-AUC, Precision, Recall, F1-score and Matthews Correlation Coefficient (MCC). The actual comparison table and observations are generated in `RESULTS.md` after running the experiment. This avoids reporting invented or unexecuted metric values.
+Each model is evaluated using Accuracy, ROC-AUC, Precision, Recall, F1-score and Matthews Correlation Coefficient (MCC). 
 
 ### Preprocessing
 - Convert `?` and blank categorical entries to missing values.
