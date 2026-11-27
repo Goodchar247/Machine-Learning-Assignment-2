@@ -105,12 +105,3 @@ The script creates:
 | Gaussian Naive Bayes | Accuracy 0.5990, AUC 0.8173, F1 0.5271, MCC 0.3736. Interpretation: compare precision/recall and MCC with the leading model |
 
 Winner is selected by AUC; also inspect F1 and MCC because the target classes are imbalanced.
-
-## F. Submission checklist
-- [ ] Push the complete project to your own GitHub repository.
-- [ ] Confirm `requirements.txt`, `README.md`, `main.py`, `model/`, `outputs/`, `test_data.csv`, and `RESULTS.md` are present.
-- [ ] Run the program on BITS Virtual Lab.
-- [ ] Capture a genuine screenshot of successful execution on BITS Virtual Lab.
-- [ ] Add your GitHub repository URL, the genuine BITS Virtual Lab screenshot, and the complete README content to the final single PDF in the order specified by the assignment.
-
-**Academic integrity note:** This project is a learning aid. Run it yourself, review the implementation and generated outputs, and make your own GitHub commits. The assignment explicitly warns against direct copy-paste submissions.
