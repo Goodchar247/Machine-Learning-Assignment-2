@@ -13,7 +13,7 @@ The UCI record describes 48,842 instances and 14 predictor features. It contains
 Predictors include age, workclass, fnlwgt, education, education-num, marital-status, occupation, relationship, race, sex, capital-gain, capital-loss, hours-per-week and native-country.
 
 ## C. GitHub Repository Link
-**Paste your own public GitHub repository URL here after creating and pushing this project.**  
+**(https://github.com/Goodchar247/Machine-Learning-Assignment-2)**  
 
 ## D. Models used and evaluation
 The program implements:
