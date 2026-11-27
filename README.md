@@ -94,6 +94,8 @@ The script creates:
 | K-Nearest Neighbors  |     0.8365 | 0.8764 |      0.6744 |   0.6134 | 0.6425 | 0.5378 |
 | Gaussian Naive Bayes |     0.5990 | 0.8173 |      0.3672 |   0.9336 | 0.5271 | 0.3736 |
 
+<img width="2340" height="1260" alt="image" src="https://github.com/user-attachments/assets/51bd6d34-34c9-40d1-94f9-c1f661610d44" />
+
 ## Observations
 
 | Model | Observation |
