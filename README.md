@@ -14,7 +14,6 @@ Predictors include age, workclass, fnlwgt, education, education-num, marital-sta
 
 ## C. GitHub Repository Link
 **Paste your own public GitHub repository URL here after creating and pushing this project.**  
-Do not submit this placeholder as a working repository link.
 
 ## D. Models used and evaluation
 The program implements:
